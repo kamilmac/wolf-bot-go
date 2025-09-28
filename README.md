@@ -4,6 +4,8 @@ A TypeScript implementation of Wolf Bot using the OpenAI Agents SDK, providing A
 
 ## Features
 
+> **Note**: Database files are now stored in the `db/` directory instead of `slack_data/`
+
 - **OpenAI Agents SDK Integration**: Uses the new OpenAI Agents SDK for simplified AI interactions
 - **Slack Socket Mode**: Real-time message handling via Slack's Socket Mode
 - **Human-like Processing**: Processes one message at a time, just like a human participant would
